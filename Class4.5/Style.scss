@@ -1,0 +1,14 @@
+$BgColor : cyan;
+$TextColor : Black;
+
+.edit{
+    background-color: $BgColor;
+    color: $TextColor;
+    margin-left: 50%;
+}
+
+button{
+    background-color: $TextColor;
+    color: aquamarine;
+    margin-left: 50%;
+}
